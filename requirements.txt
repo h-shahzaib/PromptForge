@@ -1,0 +1,6 @@
+langchain
+langchain-anthropic
+langchain-core
+python-dotenv
+click
+rich
